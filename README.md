@@ -1,5 +1,5 @@
 <h1>Peaks Browser is a lightweight Python and PyQt5 based browser</h1>
-this project is so stupid 
+this project is so stupid, I used it to learn how to program in python in April 2025
 <h2>You must have dependencies installed unless your running the compiled exe</h2>
 
 
